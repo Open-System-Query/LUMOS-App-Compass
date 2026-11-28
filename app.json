@@ -1,0 +1,16 @@
+{
+  "id": "compass",
+  "name": "Compass",
+  "version": "1.0.0",
+  "category": "Navigation",
+  "brandHex": "#1E5D6B",
+  "permissions": [],
+  "services": [
+    "ILumosSensorService",
+    "ILumosLocationService",
+    "ILumosDisplayService",
+    "ILumosSystemService"
+  ],
+  "sdk": "OpenSystemQuery.LUMOS.Sdk >= 1.0.0",
+  "registrar": "LUMOS.App.Compass.AppModule"
+}
